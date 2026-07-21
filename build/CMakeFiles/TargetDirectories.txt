@@ -1,0 +1,3 @@
+D:/GD32EB_v1.5.10_Rel/GD32EB/workspace/demo/build/CMakeFiles/demo.elf.dir
+D:/GD32EB_v1.5.10_Rel/GD32EB/workspace/demo/build/CMakeFiles/edit_cache.dir
+D:/GD32EB_v1.5.10_Rel/GD32EB/workspace/demo/build/CMakeFiles/rebuild_cache.dir

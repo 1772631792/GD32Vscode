@@ -1,0 +1,30 @@
+{
+    "configurations": [
+        {
+            "name": "GD32_ARM",
+            "includePath": [
+                "${workspaceFolder}/**",
+                "${workspaceFolder}/inc",
+                "${workspaceFolder}/Firmware/CMSIS",
+                "${workspaceFolder}/Firmware/CMSIS/GD/GD32F4xx/Include",
+                "${workspaceFolder}/Firmware/GD32F4xx_standard_peripheral/Include"
+            ],
+            "defines": [
+                "GD32F450",
+                "USE_STDPERIPH_DRIVER",
+                "__IO=volatile"
+            ],
+            "compilerPath": "D:/Environment/arm-gcc/bin/arm-none-eabi-gcc.exe",
+            "cStandard": "c11",
+            "cppStandard": "c++17",
+            "intelliSenseMode": "gcc-arm",
+            "browse": {
+                "path": [
+                    "${workspaceFolder}/**"
+                ],
+                "limitSymbolsToIncludedHeaders": true
+            }
+        }
+    ],
+    "version": 4
+}
